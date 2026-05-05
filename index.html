@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aakriti Khanal | Cybersecurity Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#050505; --card:#0d0d0d; --accent:#00ff9f; --text:#e6e6e6; --muted:#9aa0a6;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0; font-family:'Inter',sans-serif; background:var(--bg); color:var(--text);
+      scroll-behavior:smooth;
+    }
+    header{
+      min-height:100vh; display:flex; flex-direction:column; align-items:center; justify-content:center;
+      text-align:center; background:radial-gradient(circle at top, #0b0b0b, #000);
+    }
+    h1{font-family:'Orbitron',sans-serif; color:var(--accent); font-size:3rem; margin:0}
+    h2{color:var(--accent); margin-bottom:10px}
+    p{color:var(--muted); line-height:1.6}
+    nav{position:fixed; top:0; width:100%; background:#000; padding:10px; text-align:center; z-index:10}
+    nav a{margin:0 15px; color:var(--accent); text-decoration:none; font-size:14px}
+    section{padding:60px 20px; max-width:1000px; margin:auto}
+    .grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px}
+    .card{
+      background:var(--card); padding:20px; border-radius:15px;
+      box-shadow:0 0 15px rgba(0,255,159,0.15);
+      transition:transform 0.3s, box-shadow 0.3s;
+    }
+    .card:hover{
+      transform:translateY(-8px);
+      box-shadow:0 0 25px rgba(0,255,159,0.4);
+    }
+    .btn{
+      display:inline-block; margin-top:20px; padding:10px 20px; border:1px solid var(--accent);
+      color:var(--accent); text-decoration:none; border-radius:25px;
+    }
+    footer{ text-align:center; padding:20px; background:#000; font-size:14px; color:#666 }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<header>
+  <h1>Aakriti Khanal</h1>
+  <p>Cybersecurity Enthusiast | Ethical Hacker | Security Analyst</p>
+  <a href="https://github.com/aakritikhanal778/OIBSIP" class="btn">View My Work</a>
+</header>
+
+<section id="about">
+  <h2>About Me</h2>
+  <div class="card">
+    <p>I am a Computer Science and Engineering student at KPRIET with strong interest in cybersecurity and ethical hacking. I have completed a Security Analyst internship at Oasis InfoByte and enjoy working on real-world security problems and ML-based detection systems.</p>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="grid">
+    <div class="card"><b>Languages</b><p>Java, Python, JavaScript, HTML, CSS, Bash</p></div>
+    <div class="card"><b>Security Tools</b><p>Nmap, Wireshark, Burp Suite, Metasploit, Hydra</p></div>
+    <div class="card"><b>Networking</b><p>Cisco Packet Tracer, Network Analysis</p></div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Single Sign-On (SSO)</h3>
+      <p>Secure centralized authentication system using token-based login.</p>
+      <a href="https://github.com/aakritikhanal778/Single-Sign-On-SSO-" class="btn">GitHub</a>
+    </div>
+    <div class="card">
+      <h3>Phishing Detection</h3>
+      <p>Machine learning model to detect phishing emails.</p>
+      <a href="https://github.com/aakritikhanal778/Phishing-" class="btn">GitHub</a>
+    </div>
+    <div class="card">
+      <h3>Event Management</h3>
+      <p>Web system for managing campus events and registrations.</p>
+      <a href="https://github.com/aakritikhanal778/Campus-Event-Management-System" class="btn">GitHub</a>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="card">
+    <p>GitHub: <a href="https://github.com/aakritikhanal778">aakritikhanal778</a></p>
+    <p>TryHackMe: hackwithak</p>
+    <p>LinkedIn: Aakriti Khanal</p>
+  </div>
+</section>
+
+<footer>
+  © 2026 Aakriti Khanal | Cybersecurity Portfolio
+</footer>
+
+</body>
+</html>
